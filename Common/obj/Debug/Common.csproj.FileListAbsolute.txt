@@ -1,0 +1,11 @@
+D:\LTQL\QLNS\Common\bin\Debug\Common.dll
+D:\LTQL\QLNS\Common\bin\Debug\Common.pdb
+D:\LTQL\QLNS\Common\bin\Debug\DevExpress.Data.v24.2.dll
+D:\LTQL\QLNS\Common\bin\Debug\DevExpress.Xpo.v24.2.dll
+D:\LTQL\QLNS\Common\bin\Debug\DevExpress.Data.v24.2.xml
+D:\LTQL\QLNS\Common\bin\Debug\DevExpress.Xpo.v24.2.xml
+D:\LTQL\QLNS\Common\obj\Debug\Common.csproj.AssemblyReference.cache
+D:\LTQL\QLNS\Common\obj\Debug\Common.csproj.CoreCompileInputs.cache
+D:\LTQL\QLNS\Common\obj\Debug\Common.csproj.Up2Date
+D:\LTQL\QLNS\Common\obj\Debug\Common.dll
+D:\LTQL\QLNS\Common\obj\Debug\Common.pdb

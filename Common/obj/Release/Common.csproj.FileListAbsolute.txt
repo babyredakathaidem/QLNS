@@ -1,0 +1,11 @@
+D:\LTQL\QLNS\Common\bin\Release\Common.dll
+D:\LTQL\QLNS\Common\bin\Release\Common.pdb
+D:\LTQL\QLNS\Common\bin\Release\DevExpress.Data.v24.2.dll
+D:\LTQL\QLNS\Common\bin\Release\DevExpress.Xpo.v24.2.dll
+D:\LTQL\QLNS\Common\bin\Release\DevExpress.Data.v24.2.xml
+D:\LTQL\QLNS\Common\bin\Release\DevExpress.Xpo.v24.2.xml
+D:\LTQL\QLNS\Common\obj\Release\Common.csproj.AssemblyReference.cache
+D:\LTQL\QLNS\Common\obj\Release\Common.csproj.CoreCompileInputs.cache
+D:\LTQL\QLNS\Common\obj\Release\Common.csproj.Up2Date
+D:\LTQL\QLNS\Common\obj\Release\Common.dll
+D:\LTQL\QLNS\Common\obj\Release\Common.pdb

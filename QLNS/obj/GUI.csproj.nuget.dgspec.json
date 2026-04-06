@@ -1,0 +1,204 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\LTQL\\QLNS\\QLNS\\GUI.csproj": {}
+  },
+  "projects": {
+    "D:\\LTQL\\QLNS\\BUS\\BUS.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\LTQL\\QLNS\\BUS\\BUS.csproj",
+        "projectName": "BUS",
+        "projectPath": "D:\\LTQL\\QLNS\\BUS\\BUS.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {
+              "D:\\LTQL\\QLNS\\Common\\Common.csproj": {
+                "projectPath": "D:\\LTQL\\QLNS\\Common\\Common.csproj"
+              },
+              "D:\\LTQL\\QLNS\\DAO\\DAO.csproj": {
+                "projectPath": "D:\\LTQL\\QLNS\\DAO\\DAO.csproj"
+              },
+              "D:\\LTQL\\QLNS\\DTO\\DTO.csproj": {
+                "projectPath": "D:\\LTQL\\QLNS\\DTO\\DTO.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "D:\\LTQL\\QLNS\\Common\\Common.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\LTQL\\QLNS\\Common\\Common.csproj",
+        "projectName": "Common",
+        "projectPath": "D:\\LTQL\\QLNS\\Common\\Common.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "D:\\LTQL\\QLNS\\DAO\\DAO.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\LTQL\\QLNS\\DAO\\DAO.csproj",
+        "projectName": "DAO",
+        "projectPath": "D:\\LTQL\\QLNS\\DAO\\DAO.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {
+              "D:\\LTQL\\QLNS\\DTO\\DTO.csproj": {
+                "projectPath": "D:\\LTQL\\QLNS\\DTO\\DTO.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "D:\\LTQL\\QLNS\\DTO\\DTO.csproj": {
+      "restore": {
+        "projectUniqueName": "D:\\LTQL\\QLNS\\DTO\\DTO.csproj",
+        "projectName": "DTO",
+        "projectPath": "D:\\LTQL\\QLNS\\DTO\\DTO.csproj",
+        "frameworks": {
+          "net472": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net472": {}
+      }
+    },
+    "D:\\LTQL\\QLNS\\QLNS\\GUI.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\LTQL\\QLNS\\QLNS\\GUI.csproj",
+        "projectName": "GUI",
+        "projectPath": "D:\\LTQL\\QLNS\\QLNS\\GUI.csproj",
+        "packagesPath": "C:\\Users\\ConCac\\.nuget\\packages\\",
+        "outputPath": "D:\\LTQL\\QLNS\\QLNS\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files\\DevExpress 24.2\\Components\\Offline Packages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\ConCac\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 24.2.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\DevExpress 24.2\\Components\\System\\Components\\Packages": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {
+              "D:\\LTQL\\QLNS\\BUS\\BUS.csproj": {
+                "projectPath": "D:\\LTQL\\QLNS\\BUS\\BUS.csproj"
+              },
+              "D:\\LTQL\\QLNS\\DTO\\DTO.csproj": {
+                "projectPath": "D:\\LTQL\\QLNS\\DTO\\DTO.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "DevExpress.Data": {
+              "target": "Package",
+              "version": "[24.2.7, )"
+            },
+            "DevExpress.Win.Design": {
+              "target": "Package",
+              "version": "[24.2.3, )"
+            },
+            "DevExpress.Win.Reporting": {
+              "target": "Package",
+              "version": "[24.2.3, )"
+            },
+            "DevExpress.Xpo": {
+              "target": "Package",
+              "version": "[24.2.7, )"
+            },
+            "Microsoft.Extensions.Configuration": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            },
+            "Microsoft.Extensions.Configuration.Json": {
+              "target": "Package",
+              "version": "[9.0.5, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            },
+            "System.Data.SQLite": {
+              "target": "Package",
+              "version": "[1.0.119, )"
+            },
+            "System.Data.SQLite.EF6": {
+              "target": "Package",
+              "version": "[1.0.119, )"
+            },
+            "System.Data.SQLite.Linq": {
+              "target": "Package",
+              "version": "[1.0.117, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="FlashCreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmBangLuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmBaoCaoLuong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmBaoCaoNhanSu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmChamCong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmDoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmNhanSu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmQuenmatkhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmThongBao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmXemBaoCao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="rptBaoCaoNhanSu.cs">
+      <SubType>XtraReport</SubType>
+    </Compile>
+    <Compile Update="rptLuongTheoThang.cs">
+      <SubType>XtraReport</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
