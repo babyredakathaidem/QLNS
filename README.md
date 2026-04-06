@@ -1,27 +1,8 @@
-# QLNS Project
-
-## Project Overview
-This project is designed to manage and streamline the operations of a QLNS system.
-
-## Features
-- Feature 1: Description
-- Feature 2: Description
-- Feature 3: Description
-
 ## Installation
-1. Clone the repository.
-2. Install dependencies.
-3. Run the application.
 
-## Usage
-Instructions on how to use the application.
+To install DevExpress, please follow these instructions:
 
-## License
-Specify the license under which the project is distributed.
-
-## Authors
-- Author 1
-- Author 2
-
-## Acknowledgments
-Mention any inspirations or resources used in the development of the project.
+1. Download the DevExpress installer from the [official site](https://www.devexpress.com/).
+2. Run the installer and follow the on-screen instructions.
+3. After installation, you can use DevExpress controls in your projects.
+4. Make sure to check the documentation for any additional setup required.
